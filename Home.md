@@ -1,1 +1,1 @@
-# Welcome to the OpenSES wiki!
+# Welcome to the OpenSES!
