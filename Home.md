@@ -16,8 +16,12 @@ SES Version 4.1 was the last publicly available version of the program before di
 
 ### Removing Restrictions on SES
 
-After the tragic events of September 11, 2001, the United States Government restricted distribution of the source code and program to new users. SES was classified under the US Sensitive Security Information (SSI) Program for perceived security issues SES's capabilities could present. A campaign, spearheaded by [NeverGray](https://www.nevergray.biz/), began in September 2018 to petition the US Government to remove the SSI on the computer program. Due to the committed efforts of this campaign, the SSI classification of SES Version 4.1 was removed in March 2021.
+After the tragic events of September 11, 2001, the United States Government restricted distribution of the source code and program to new users. SES was classified under the U.S. Sensitive Security Information (SSI) Program for perceived security issues SES's capabilities could present. A campaign, spearheaded by [NeverGray](https://www.nevergray.biz/), began in September 2018 to petition the U.S. Government to remove the SSI on the computer program. Due to the committed efforts of this campaign, the SSI classification of SES Version 4.1 was removed in March 2021.
 
 A copy of SES Version 4.1, as distributed prior to the SSI restriction, can be obtained from [NeverGray](https://www.nevergray.biz/ses)
 
+## Further Development
 
+Presently, there is uncertainty regarding any further improvement to SES Version 4.1 by the U.S. Government. Also, other one-dimensional solvers developed from SES are proprietary and closed-source. A group of tunnel ventilation engineers have therefore decided to undertake an open-source fork of SES Version 4.1. Success has been demonstrated through the open-source development of tunnel ventilation industry tools such as [Fire Dynamics Simulator](https://github.com/firemodels/fds) and [OpenFOAM](https://github.com/OpenFOAM).
+
+## Releases
