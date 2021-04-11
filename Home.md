@@ -6,6 +6,8 @@
 
 ### History
 
-The Subway Environment Simulation (SES) computer program is an engineering solver used to analyse tunnels and underground environments. SES was initially developed during the 1970s as part of a United States Department of Transport funded initiative. The solver consists of analytical and predictive models for aerodynamic and thermodynamic phenomena based on one-dimensional computational theory. The original program was designed for mainframe computers and used punched cards for data input.
+The Subway Environment Simulation (SES) computer program is an engineering solver used to analyse tunnels and underground environments. SES was initially developed during the  early 1970s as part of a United States Department of Transport funded initiative. The solver consists of analytical and predictive models for aerodynamic and thermodynamic phenomena based on one-dimensional computational theory. The original program was designed for mainframe computers and used punched cards for data input. Version 1 of the computer program was released in 1975. Following continued testing, improvements, and validation, Version 2 was released in 1976.
+
+With SES Version 3 came the inclusion of models to aid the assessment of fire phenomena and designing emergency ventilation systems to control smoke movement. One-dimensional computational theory was retained, as the SES Fire Model was designed with the ability to simulate the _overall_ effects of a tunnel fire on the ventilation system. Version 3 was released in 1982. In March 1992, Version 3.01 was released as the first version developed for personal computers. The conversion to PCs brought improvements which allowed for larger and more detailed tunnel systems to be analysed.
 
 
