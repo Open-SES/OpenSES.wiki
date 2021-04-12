@@ -18,11 +18,11 @@ SES Version 4.1 was the last publicly available version of the program before di
 
 After the tragic events of September 11, 2001, the United States Government became more sensitive to how bad actors could use software and data for nefarious purposes. Sometime in 2003, the United States Government halted the distribution of SES. While no official documentation can be found, there was a perception that the program was classified under the U.S. Sensitive Security Information (SSI) Program for perceived security issues. A campaign, spearheaded by [NeverGray](https://www.nevergray.biz/), began in September 2018 to petition the U.S. Government to remove any restriction for distribution of the program, source code, and documentation. Due to the committed efforts of this campaign, the SSI classification of SES Version 4.1 was removed in March 2021.
 
-A copy of SES Version 4.1, as distributed prior to the SSI restriction, can be obtained from [NeverGray](https://www.nevergray.biz/ses)
+A copy of SES Version 4.1, as distributed prior to the SSI restriction, can be obtained from [NeverGray](https://www.nevergray.biz/ses).
 
 ## Further Development
 
-Presently, there is uncertainty regarding any further improvement to SES Version 4.1 by the U.S. Government. Also, other one-dimensional solvers developed from SES are proprietary and closed-source. A group of tunnel ventilation engineers have therefore decided to undertake an open-source fork of SES Version 4.1. Success has been demonstrated through the open-source development of tunnel ventilation industry tools such as [Fire Dynamics Simulator](https://github.com/firemodels/fds) and [OpenFOAM](https://github.com/OpenFOAM). The OpenSES initiative aims to create a community that encourage the development of SES, allowing the program to progress along with the evolution of the tunnel ventilation and life safety industry.
+Presently, there is uncertainty regarding any further improvement to SES Version 4.1 by the U.S. Government. Also, other one-dimensional solvers developed from SES are proprietary and closed-source. A group of tunnel ventilation engineers have therefore decided to undertake an open-source fork of SES Version 4.1. Success has been demonstrated through the open-source development of tunnel ventilation industry tools such as [Fire Dynamics Simulator](https://github.com/firemodels/fds) and [OpenFOAM](https://github.com/OpenFOAM). The OpenSES initiative aims to create a community that encourages the development of SES, allowing the program to progress along with the evolution of the tunnel ventilation and life safety industry.
 
 ## Releases
 
