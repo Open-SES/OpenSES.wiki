@@ -22,6 +22,8 @@ A copy of SES Version 4.1, as distributed prior to the SSI restriction, can be o
 
 ## Further Development
 
-Presently, there is uncertainty regarding any further improvement to SES Version 4.1 by the U.S. Government. Also, other one-dimensional solvers developed from SES are proprietary and closed-source. A group of tunnel ventilation engineers have therefore decided to undertake an open-source fork of SES Version 4.1. Success has been demonstrated through the open-source development of tunnel ventilation industry tools such as [Fire Dynamics Simulator](https://github.com/firemodels/fds) and [OpenFOAM](https://github.com/OpenFOAM).
+Presently, there is uncertainty regarding any further improvement to SES Version 4.1 by the U.S. Government. Also, other one-dimensional solvers developed from SES are proprietary and closed-source. A group of tunnel ventilation engineers have therefore decided to undertake an open-source fork of SES Version 4.1. Success has been demonstrated through the open-source development of tunnel ventilation industry tools such as [Fire Dynamics Simulator](https://github.com/firemodels/fds) and [OpenFOAM](https://github.com/OpenFOAM). The OpenSES initiative aims to create a community that encourage the development of SES, allowing the program to progress along with the evolution of the tunnel ventilation and life safety industry.
 
 ## Releases
+
+Keep track of the evolution of OpenSES over on our [Release Notes](https://github.com/Open-SES/OpenSES/wiki/OpenSES-Release-Notes) page.
