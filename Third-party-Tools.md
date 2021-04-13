@@ -1,6 +1,6 @@
 # Third-party Tools
 
-The information provided below is done as a convenience to the OpenSES community. Users who have tools that can be of benefit to the community are welcome to submit information and links to the maintainers for inclusion on this list. Any mention of computer hardware, software or services within this list, does not constitute endorsement by members or contributors of OpenSES. Additionally, inclusion on this list does not indicate that these tools are necessarily those best suited for the intended purpose. The descriptions below were submitted by the third-party providers.
+The information provided below is done as a convenience to the OpenSES community. Users who have tools that can be of benefit to the community are welcome to submit information and links to the maintainers for inclusion on this list. Any mention of computer hardware, software or services within this list, does not constitute endorsement by members or contributors of OpenSES. Additionally, inclusion on this list does not indicate that these tools are necessarily those best suited for the intended purpose. The descriptions below were submitted along with the third-party tool suggestion.
 
 ## User Input
 
