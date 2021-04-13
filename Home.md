@@ -27,3 +27,7 @@ Presently, there is uncertainty regarding any further improvement to SES Version
 ## Releases
 
 Keep track of the evolution of OpenSES over on our [Release Notes](https://github.com/Open-SES/OpenSES/wiki/OpenSES-Release-Notes) page.
+
+## Third-party Tools
+
+A list is provided of [third-party tools](https://github.com/Open-SES/OpenSES/wiki/Third-party-Tools) suggested by members of the OpenSES community. These tools may help with user input and post-processing.
