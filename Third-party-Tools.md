@@ -12,4 +12,14 @@ The information provided below is done as a convenience to the OpenSES community
 
 [Atom](https://atom.io/) is a feature rich, customisable, cross-platform open-source text editor developed by GitHub. Its tag line is _A hackable text editor for the 21st Century_. There is an extensive development community that provides packages to extend its capability with features such as file comparison. Atom has a Teletype feature that allows users to collaborate on a text file in real-time, that can help with remote working and support. It supports Git and GitHub version control out of the box. Along with tabbed editing and powerful find & replace, Atom includes a smart autocompletion feature that helps when typing repeated text string in files.
 
+### Next-In
+![Next-In Workflow](https://static.wixstatic.com/media/efef29_17eea0a8b09e4d88a0e868897b455ca8~mv2.jpg)
+
+[Next-in](https://www.nevergray.biz/next-in) gives SES users the power to create and modify input files with Excel. This tool uses a free license from Never Gray. 
+
 ## Post-processing
+
+### Next-Vis
+![Next-Vis Logo](https://static.wixstatic.com/media/efef29_510e9c0ef9b3468ca2019e41c02eba17~mv2.png)
+
+[Next-Vis](https://www.nevergray.biz/software) converts SES output point in time and summary information into Excel spreadsheets. For visuals, the tool modifies Visio figures to include airflow and temperature data. Users first create Visio figures with stencils provided with the software. The software is available for free during beta testing until 31 July 2021. [Request a free license](https://www.nevergray.biz/contact)
