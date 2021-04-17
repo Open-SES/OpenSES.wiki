@@ -9,3 +9,7 @@ The initial OpenSES fork from SES Version 4.1 is in beta. The following outlines
 
 ### Known Issues
 * There is no screen output currently.
+* Compiler warning for potential bug that earlier compiler never picked up previously.
+* Update needed for output cover page noting OpenSES version number, when selected.
+
+
