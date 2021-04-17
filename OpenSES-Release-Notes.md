@@ -8,3 +8,4 @@ The initial OpenSES fork from SES Version 4.1 is in beta. The following outlines
 * Makefile updated for statically linked libraries.
 
 ### Known Issues
+* There is no screen output currently.
