@@ -22,4 +22,4 @@ The information provided below is done as a convenience to the OpenSES community
 ### Next-Vis
 ![Next-Vis Logo](https://static.wixstatic.com/media/efef29_510e9c0ef9b3468ca2019e41c02eba17~mv2.png)
 
-[Next-Vis](https://www.nevergray.biz/software) converts SES output point in time and summary information into Excel spreadsheets. For visuals, the tool modifies Visio figures to include airflow and temperature data. Users first create Visio figures with stencils provided with the software. The software is available for free during beta testing until 31 July 2021. [Request a free license](https://www.nevergray.biz/contact)
+[Next-Vis](https://www.nevergray.biz/next-vis) converts SES output point in time and summary information into Excel spreadsheets. For visuals, the tool modifies Visio figures to include airflow and temperature data. Users first create Visio figures with stencils provided with the software. The software is available for free during beta testing until 31 July 2021. [Request a free license](https://www.nevergray.biz/contact)
