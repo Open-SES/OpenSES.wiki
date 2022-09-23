@@ -1,3 +1,7 @@
+Register for the in-person OpenSES meeting on Friday, 30 September 2022, at 16:00 BST after BHR’s ISAVFT. This is your chance to influence updates to the program and documentation.
+
+https://www.nevergray.biz/event-details/openses-meeting-after-bhrs-isavft
+
 # Welcome to OpenSES!
 
 **OpenSES** is an open-source fork of version 4.1 of the Subway Environment Simulation (SES) computer program.
